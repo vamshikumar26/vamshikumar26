@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I'm vamshi, aspiring Data Engineer experienced in building scalable data pipelines, ETL/ELT workflows, and cloud-based solutions on Microsoft Azure. Skilled in Azure Data Factory, Databricks, Synapse, Medallion Architecture, Python, SQL, and big data, delivering secure, automated, and optimized data systems.
+I'm Vamshi, aspiring Data Engineer experienced in building scalable data pipelines, ETL/ELT workflows, and cloud-based solutions on Microsoft Azure. Skilled in Azure Data Factory, Databricks, Synapse, Medallion Architecture, Python, SQL, and big data, delivering secure, automated, and optimized data systems.
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ### 💻 What I do
 
